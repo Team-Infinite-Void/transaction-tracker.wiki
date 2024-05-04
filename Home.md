@@ -1,5 +1,3 @@
-# Home
-
 ## Transaction Tracker
 
 Transaction Tracker is an advanced application designed to help users manage and analyze their financial transactions securely. It allows users to log purchases, view transaction history, and generate analytics to better understand their spending habits.
@@ -67,7 +65,7 @@ Transaction Tracker is released under the MIT License. For more details, see the
 
 # Release Notes
 
-## Version 1.0
+## Version 1.0.0
 - Initial release featuring account management, transaction logging, and basic analytics.
 
 ---
