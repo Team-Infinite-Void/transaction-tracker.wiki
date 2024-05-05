@@ -2,7 +2,7 @@
 
 ## Home
 
-Transaction Tracker is an advanced application designed to help users manage and analyze their financial transactions securely. It allows users to log purchases, view transaction history, and generate analytics to better understand their spending habits.
+Transaction Tracker is an advanced application designed to help users manage and analyze their financial transactions securely. It allows users to log purchases, view transaction history, and generate analytics to better understand their spending habits while safeguarding their information with encrypted databases.  All you need is Python installed on your device to have this powerful tool at your disposal anytime, anywhere.
 
 ---
 
@@ -25,26 +25,23 @@ For any inquiries, support requests, or feedback, please contact us at: support@
 This guide will help you navigate the Transaction Tracker application from installation to managing your transactions.
 
 ### Installation
-1. Download the application from our [GitHub repository](https://github.com/Team-Infinite-Void/transaction-tracker).
-2. Run the installer and follow the on-screen instructions.
+1. Clone the repository: git clone https://github.com/Team-Infinite-Void/transaction-tracker
+2. Install the required packages: pip install -r requirements.txt
+3. Run the application from the folder that contains the python scripts: python transaction_tracker.py
+
+[[https://github.com/Team-Infinite-Void/transaction-tracker/blob/main/images/install.png]]
 
 ### Creating an Account
-1. Launch the application and click on 'Create Account'.
-2. Enter the required details and submit.
+1. Press 2 and enter your username and password.
+2. Open the QR code image file in the directory that contains the python scripts and scan it with Google Authenticator.
 
-   ![Create Account](URL-to-createaccount-screenshot.png)
+[[https://github.com/Team-Infinite-Void/transaction-tracker/blob/main/images/create_account.png]]
 
-### Adding Transactions
-1. Log in to your account.
-2. Navigate to 'Add Transaction'.
-3. Fill in the transaction details and save.
+### Accessing Transactions Functions
+1. Press 1 and enter your credentials.
+2. You will be shown a menu that you can select an option from.  Simply choose what you want to do and follow the on screen prompts.
 
-   ![Add Transaction](URL-to-addtransaction-screenshot.png)
-
-### Viewing Transactions
-1. Go to the 'Transaction History' tab to view all your transactions.
-
-   ![Transaction History](URL-to-transactionhistory-screenshot.png)
+[[https://github.com/Team-Infinite-Void/transaction-tracker/blob/main/images/logged_in.png]]
 
 ---
 
@@ -68,7 +65,7 @@ Transaction Tracker is released under the MIT License. For more details, see the
 # Release Notes
 
 ## Version 1.0.0
-- Initial release featuring account management, transaction logging, and basic analytics.
+- Initial release featuring account management, transaction logging, encryption, and basic analytics.
 
 ---
 
