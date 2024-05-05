@@ -58,7 +58,7 @@ This guide will help you navigate the Transaction Tracker application from insta
 - The developers are not responsible for any financial discrepancies or data loss due to software misuse or hardware failure. Users are encouraged to maintain backups of their data.
 
 ## License
-Transaction Tracker is released under the MIT License. For more details, see the LICENSE file in our repository.
+Transaction Tracker is released under the MIT License. For more details, see the [LICENSE file](https://github.com/Team-Infinite-Void/transaction-tracker/blob/main/LICENSE.txt) in our repository.
 
 ---
 
@@ -67,6 +67,8 @@ Transaction Tracker is released under the MIT License. For more details, see the
 ## Version 1.0.0
 - Initial release featuring account management, transaction logging, encryption, and basic analytics.
 
+## Version 1.0.1
+- Improvements to encryption, particularly the transaction database.
 ---
 
 # Appendix
