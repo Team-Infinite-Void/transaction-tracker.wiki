@@ -1,4 +1,6 @@
-## Transaction Tracker
+[[https://github.com/Team-Infinite-Void/transaction-tracker/blob/main/images/money.jpg]]
+
+## Home
 
 Transaction Tracker is an advanced application designed to help users manage and analyze their financial transactions securely. It allows users to log purchases, view transaction history, and generate analytics to better understand their spending habits.
 
